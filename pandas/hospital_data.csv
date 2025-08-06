@@ -1,0 +1,7 @@
+Patient_ID,Name,Age,Department,Admission_Date,Bill
+P001,Vijay,34.0,Carona,2025-01-15,10000.0
+P002,Amith,30.0,Cancer,2025-01-15,76000.0
+P003,Kiran,,Neurology,2025-01-15,10000.0
+P004,Ajay,60.0,Cardiology,2025-01-15,20000.0
+P005,Suresh,25.0,Cancer,2025-01-15,80000.0
+P006,,50.0,Fever,2025-01-15,
